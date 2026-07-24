@@ -1,0 +1,22 @@
+h1 {
+    color: blue;
+}
+
+p {
+    color: rgb(139, 34, 34);
+    font-size: 20px;
+    padding: 15px;
+    margin: 20px;
+    border: 2px solid black;
+}
+
+.container {
+    display: flex;
+    gap: 15px;
+}
+.container {
+    display: flex;
+    gap: 15px;
+    justify-content:flex-end;
+    align-items: center;
+}
